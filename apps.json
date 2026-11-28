@@ -1,0 +1,18 @@
+{
+  "company": "Mobilehub",
+  "contact_email": "support@mobilehub.tr",
+  "governing_law": "Republic of Türkiye",
+  "last_updated": "2026-11-28",
+  "apps": [
+    {
+      "slug": "ai-interactive-story",
+      "name": "AI Interactive Story",
+      "uses_subscriptions": true,
+      "third_parties": [
+        "AI text generation provider (your story prompts are sent to generate responses)",
+        "RevenueCat (subscription management)",
+        "Apple App Store (payments)"
+      ]
+    }
+  ]
+}
