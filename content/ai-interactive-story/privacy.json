@@ -1,0 +1,86 @@
+{
+  "title": "Privacy Policy",
+  "intro": "This policy explains what data Inkey (\"the app\") collects, why we use it and who we share it with. The app is provided by Mobilehub (\"we\", \"us\"). We do not show ads, we do not sell your data and we do not track you across apps or websites.",
+  "sections": [
+    {
+      "heading": "1. Data we collect",
+      "paragraphs": [
+        "Account: A random account ID is created for your guest account. We do not ask for your name, email address or phone number. Your session key is stored securely on your device. If you sign in with Apple, we store the user identifier Apple gives this app and a token from Apple that is used to remove the link with Apple if your account is deleted. We do not ask Apple for your name or email address.",
+        "Stories: The stories you start, your character and the characters you create, the moves you write, the passages the narrator writes, story summaries, and the illustrations and videos you generate.",
+        "Account details: Your chosen language, gem balance and gem history, your PRO plan and its expiry date, and the dates you gave consent (age 18+ and AI processing).",
+        "Purchases: Store transaction ID, product, store and date. We never see your card or payment details; payment is taken by Apple or Google.",
+        "Technical data: Server logs (for example request times and error codes) may be kept briefly to run the service and prevent abuse.",
+        "On your device only: Your reading settings, reminder preference, onboarding answers and an unsent story draft are stored on your device and are not sent to us. Reminders are scheduled on your device; no push token is sent to us.",
+        "We do not use third-party analytics, and we do not collect your location, contacts, photos or advertising identifier."
+      ]
+    },
+    {
+      "heading": "2. Why we use it",
+      "paragraphs": [
+        "To write, store and continue your stories; to manage your gem balance and subscription; to enforce content rules; and to keep the service secure and working.",
+        "We do not use your data for advertising, profiling or tracking you across apps."
+      ]
+    },
+    {
+      "heading": "3. AI providers",
+      "paragraphs": [
+        "To generate narrator passages and to moderate content, your story text (your moves, character descriptions, earlier parts of the story and its summary) is sent to Anthropic, PBC, which provides the Claude AI model. We do this based on the explicit consent you give when you create your account.",
+        "When you ask for an image or video of a scene, a short description of that scene written from your story (and, for a video, the scene image) is sent to Replicate, Inc. to generate it.",
+        "Your account ID, name and contact details are not sent to these providers. They process the data under their own privacy policies and their agreements with us. We recommend that you do not write personal information into your stories."
+      ]
+    },
+    {
+      "heading": "4. Other services we share data with",
+      "paragraphs": [
+        "Purchases: RevenueCat and the Apple App Store / Google Play are used to process and verify subscriptions and gem packs. Only your random account ID and purchase details are sent to RevenueCat.",
+        "Sign in with Apple: If you choose it, Apple confirms your identity to us; see Section 1 for what we store.",
+        "Hosting: Your data is stored in a database hosted by Supabase and processed on the cloud servers that run the service.",
+        "Legal requirements: We may share data with authorities where required by law."
+      ]
+    },
+    {
+      "heading": "5. Retention",
+      "paragraphs": [
+        "Your stories and account details are kept for as long as your account exists. When you delete a story, it and all its passages are permanently removed from our servers.",
+        "When your account is deleted, your stories and account details are deleted. Purchase records may be kept, unlinked from your account, for accounting and legal obligations."
+      ]
+    },
+    {
+      "heading": "6. Your rights",
+      "paragraphs": [
+        "Depending on where you live (for example under the GDPR or Turkish KVKK), you have the right to access, correct, delete and port your data and to object to its processing. If you want to withdraw your AI consent, you can delete your account, since story generation depends on it.",
+        "You can delete your account and all its data yourself at any time in the app under Profile > Settings > Delete account. To exercise your other rights, or to request deletion without the app, contact us at the address below; we will respond within a reasonable time."
+      ]
+    },
+    {
+      "heading": "7. Security",
+      "paragraphs": [
+        "Data is encrypted in transit (HTTPS) and access is limited to authorised systems. No system is completely secure, but we take reasonable measures to protect your data."
+      ]
+    },
+    {
+      "heading": "8. Age limit",
+      "paragraphs": [
+        "The app is not intended for anyone under 18 and we do not knowingly collect data from them. If we learn that someone under 18 is using the app, we will delete their account."
+      ]
+    },
+    {
+      "heading": "9. International transfers",
+      "paragraphs": [
+        "Our service providers may process data on servers outside your country. These transfers are made with safeguards that comply with applicable data protection rules."
+      ]
+    },
+    {
+      "heading": "10. Changes",
+      "paragraphs": [
+        "We may update this policy. We will announce significant changes in the app; the current version is always on this page."
+      ]
+    },
+    {
+      "heading": "11. Contact",
+      "paragraphs": [
+        "For questions and requests, contact us at {contact}."
+      ]
+    }
+  ]
+}

@@ -6,12 +6,15 @@
   "apps": [
     {
       "slug": "ai-interactive-story",
-      "name": "AI Interactive Story",
+      "name": "Inkey",
+      "last_updated": "2026-12-02",
       "uses_subscriptions": true,
       "third_parties": [
-        "AI text generation provider (your story prompts are sent to generate responses)",
-        "RevenueCat (subscription management)",
-        "Apple App Store (payments)"
+        "Anthropic (Claude): story text is sent to generate narrator passages and to moderate content",
+        "Replicate: scene descriptions are sent to generate illustrations and videos",
+        "RevenueCat (subscription and purchase verification)",
+        "Apple App Store / Google Play (payments)",
+        "Supabase (database hosting)"
       ]
     }
   ]
