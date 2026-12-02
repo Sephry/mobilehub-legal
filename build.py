@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Generates static Privacy Policy / Terms of Use pages for each app in apps.json.
 Output: dist/<slug>/privacy/index.html, dist/<slug>/terms/index.html, dist/index.html
+
+An app whose text differs from the generic template keeps its own documents in
+content/<slug>/privacy.json and content/<slug>/terms.json:
+  {"title": "...", "intro": "...", "sections": [{"heading": "...", "paragraphs": ["..."]}]}
+Paragraphs are plain text; {contact}, {governing_law} and {apple_eula} are filled in here.
+An app without such a file uses the generic template below.
 """
 import html, json, pathlib, shutil
 
@@ -8,6 +14,8 @@ root = pathlib.Path(__file__).parent
 cfg = json.loads((root / "apps.json").read_text())
 dist = root / "dist"
 shutil.rmtree(dist, ignore_errors=True)
+
+APPLE_EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 
 STYLE = """
 :root{--bg:#fff;--fg:#1d1d1f;--mut:#6e6e73;--ln:#e5e5ea}
@@ -25,11 +33,48 @@ def page(title, body):
 <title>{html.escape(title)}</title><style>{STYLE}</style></head>
 <body><main>{body}</main></body></html>"""
 
+def updated(app):
+    return app.get("last_updated", cfg["last_updated"])
+
+def link(url, text=None):
+    return f'<a href="{html.escape(url)}">{html.escape(text or url)}</a>'
+
+def custom(app, doc, other_href, other_label):
+    """Renders content/<slug>/<doc>.json, or returns None if the app has no such file."""
+    path = root / "content" / app["slug"] / f"{doc}.json"
+    if not path.exists():
+        return None
+    data = json.loads(path.read_text())
+    e = cfg["contact_email"]
+    fills = {
+        "{contact}": link(f"mailto:{e}", e),
+        "{governing_law}": html.escape(cfg["governing_law"]),
+        "{apple_eula}": link(APPLE_EULA),
+    }
+
+    def text(raw):
+        out = html.escape(raw, quote=False)
+        for key, value in fills.items():
+            out = out.replace(key, value)
+        return out
+
+    body = "".join(
+        f"<h2>{html.escape(s['heading'])}</h2>" + "".join(f"<p>{text(p)}</p>" for p in s["paragraphs"])
+        for s in data["sections"]
+    )
+    return f"""<nav><a href="{other_href}">{other_label}</a></nav>
+<h1>{html.escape(data['title'])}</h1><div class="meta">{html.escape(app['name'])} · Last updated {updated(app)}</div>
+<p>{text(data['intro'])}</p>
+{body}"""
+
 def privacy(app):
+    own = custom(app, "privacy", "../terms/", "Terms of Use")
+    if own is not None:
+        return own
     n, c, e = map(html.escape, (app["name"], cfg["company"], cfg["contact_email"]))
     tp = "".join(f"<li>{html.escape(t)}</li>" for t in app.get("third_parties", []))
     return f"""<nav><a href="../terms/">Terms of Use</a></nav>
-<h1>Privacy Policy</h1><div class="meta">{n} · Last updated {cfg['last_updated']}</div>
+<h1>Privacy Policy</h1><div class="meta">{n} · Last updated {updated(app)}</div>
 <p>This Privacy Policy explains how {c} ("we", "us") handles information in connection with the {n} mobile app ("the App").</p>
 <h2>Information we collect</h2>
 <p>We do not require you to create an account and we do not knowingly collect your name, email address, or precise location. The App may process the following:</p>
@@ -51,6 +96,9 @@ def privacy(app):
 <h2>Contact</h2><p><a href="mailto:{e}">{e}</a></p>"""
 
 def terms(app):
+    own = custom(app, "terms", "../privacy/", "Privacy Policy")
+    if own is not None:
+        return own
     n, c, e = map(html.escape, (app["name"], cfg["company"], cfg["contact_email"]))
     law = html.escape(cfg["governing_law"])
     sub = ""
@@ -58,7 +106,7 @@ def terms(app):
         sub = """<h2>Subscriptions and purchases</h2>
 <p>Some features require a paid subscription or in-app purchase. Payment is charged to your Apple ID account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends. You can manage or cancel subscriptions in your Apple ID account settings after purchase. Any unused portion of a free trial is forfeited when you purchase a subscription. Refunds are handled by Apple according to its policies.</p>"""
     return f"""<nav><a href="../privacy/">Privacy Policy</a></nav>
-<h1>Terms of Use</h1><div class="meta">{n} · Last updated {cfg['last_updated']}</div>
+<h1>Terms of Use</h1><div class="meta">{n} · Last updated {updated(app)}</div>
 <p>By downloading or using {n} ("the App"), provided by {c}, you agree to these Terms. If you do not agree, do not use the App.</p>
 <h2>License</h2>
 <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes on devices you own or control, subject to the Apple Media Services Terms.</p>
