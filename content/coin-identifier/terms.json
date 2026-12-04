@@ -1,0 +1,104 @@
+{
+  "title": "Terms of Use",
+  "intro": "These terms govern your use of Patina (\"the app\"), provided by Mobilehub (\"we\", \"us\"). By using the app you agree to these terms and to our Privacy Policy. If you do not agree, do not use the app.",
+  "sections": [
+    {
+      "heading": "1. The service",
+      "paragraphs": [
+        "Patina identifies coins from your photos using artificial intelligence and helps you catalogue your collection. It can estimate a coin's value, grade and metal content, look for signs of a counterfeit, check for known errors and varieties, answer questions about coins, and show catalogue prices and auction results from third-party sources."
+      ]
+    },
+    {
+      "heading": "2. Results are estimates",
+      "paragraphs": [
+        "Identifications, grades, value estimates, authenticity checks, error and variety findings and chat answers are generated automatically and may be inaccurate or incomplete. They are for information only. They are not a professional appraisal, authentication or grading, and they are not financial or investment advice.",
+        "Market prices come from catalogue data and past sales and may be out of date. Metal values are based on spot prices that change constantly.",
+        "Before you buy, sell, insure or clean a coin, have it checked by a reputable dealer or a professional grading service. You are responsible for the decisions you make based on the app."
+      ]
+    },
+    {
+      "heading": "3. Free use and Premium",
+      "paragraphs": [
+        "You can try the app with a limited number of free identifications. Premium unlocks unlimited identifications and the additional features described on the purchase screen. We may change which features are free or included in Premium."
+      ]
+    },
+    {
+      "heading": "4. Premium subscription",
+      "paragraphs": [
+        "Premium is offered as an auto-renewing subscription (for example weekly or yearly) at the price shown on the purchase screen, which may vary by country. Payment is charged to your Apple Account when you confirm the purchase.",
+        "The subscription renews automatically unless it is cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within the 24 hours before the current period ends. You can manage and cancel your subscription in your Apple Account settings (Settings > your name > Subscriptions). Deleting the app does not cancel a subscription.",
+        "If a free trial is offered, the paid subscription starts when the trial ends unless you cancel at least 24 hours before then. Any unused part of a free trial is forfeited when you purchase a subscription."
+      ]
+    },
+    {
+      "heading": "5. Purchases and refunds",
+      "paragraphs": [
+        "All purchases are made through the App Store and are subject to Apple's terms. Refund requests are handled by Apple through its own process.",
+        "You can restore an active subscription on another device signed in to the same Apple Account with Restore purchases in Settings."
+      ]
+    },
+    {
+      "heading": "6. Your collection",
+      "paragraphs": [
+        "Your collection is stored on your device and, if you use iCloud, in your private iCloud. We do not keep a copy on our servers, so we cannot recover it for you. Data may be lost if you delete the app, lose your device, turn off iCloud or if iCloud has a problem; keep your own backups (for example with Export collection) if your collection matters to you.",
+        "Deleting a coin or using Delete all coins cannot be undone."
+      ]
+    },
+    {
+      "heading": "7. Your content",
+      "paragraphs": [
+        "Photos and notes you add remain yours. You allow us and our service providers to process them only to provide the features you use. Only use photos you have the right to use.",
+        "You may use the analyses and share cards the app creates for you for personal purposes, including sharing them with others."
+      ]
+    },
+    {
+      "heading": "8. Acceptable use",
+      "paragraphs": [
+        "You agree not to: use the app for anything unlawful, including presenting or selling counterfeit coins as genuine; upload images that infringe the rights of others or contain illegal content; copy, modify, resell or reverse engineer the app; or attempt to overload the app or its servers, use automated means to access them, or bypass their security or usage limits.",
+        "We may restrict access to the service for copies of the app that break these rules."
+      ]
+    },
+    {
+      "heading": "9. Third-party services",
+      "paragraphs": [
+        "The app relies on and links to third-party services, such as Apple, OpenAI, RevenueCat, Numista and eBay. We are not responsible for their content, availability or terms."
+      ]
+    },
+    {
+      "heading": "10. Changes to the service",
+      "paragraphs": [
+        "We may change, add or remove features to improve the app. Features that need an internet connection, such as identification, the coin chat and prices, may occasionally be unavailable."
+      ]
+    },
+    {
+      "heading": "11. Limitation of liability",
+      "paragraphs": [
+        "The app is provided \"as is\". To the extent permitted by applicable law, we are not liable for indirect damages arising from your use of the app, including losses from relying on identifications, value estimates or authenticity checks. This does not limit your statutory rights as a consumer."
+      ]
+    },
+    {
+      "heading": "12. Governing law",
+      "paragraphs": [
+        "These terms are governed by the laws of the {governing_law}, without prejudice to mandatory consumer protection rules in your country of residence."
+      ]
+    },
+    {
+      "heading": "13. Changes to these terms",
+      "paragraphs": [
+        "We may update these terms. We will announce significant changes in the app. Continuing to use the app after a change means you accept the updated terms."
+      ]
+    },
+    {
+      "heading": "14. Apple",
+      "paragraphs": [
+        "Apple's standard End User License Agreement (EULA) also applies to your use of the app: {apple_eula}. These terms are between you and us only; Apple is not responsible for the app or its content."
+      ]
+    },
+    {
+      "heading": "15. Contact",
+      "paragraphs": [
+        "For questions and requests, contact us at {contact}."
+      ]
+    }
+  ]
+}

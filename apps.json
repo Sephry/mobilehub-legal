@@ -16,6 +16,19 @@
         "Apple App Store / Google Play (payments)",
         "Supabase (database hosting)"
       ]
+    },
+    {
+      "slug": "coin-identifier",
+      "name": "Patina",
+      "last_updated": "2026-12-05",
+      "uses_subscriptions": true,
+      "third_parties": [
+        "OpenAI: coin photos, chat messages and set names are sent to identify coins and answer questions",
+        "RevenueCat (subscription and purchase verification)",
+        "Apple App Store (payments), iCloud / CloudKit (collection sync)",
+        "Google Firebase App Check (app verification)",
+        "Numista and gold-api.com (catalogue prices and metal spot prices, fetched by our server)"
+      ]
     }
   ]
 }
