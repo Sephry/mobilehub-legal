@@ -29,6 +29,19 @@
         "Google Firebase App Check (app verification)",
         "Numista and gold-api.com (catalogue prices and metal spot prices, fetched by our server)"
       ]
+    },
+    {
+      "slug": "jewelry-identifier",
+      "name": "JewelCheck",
+      "last_updated": "2026-12-12",
+      "uses_subscriptions": true,
+      "third_parties": [
+        "OpenAI: jewelry photos, corrections, chat messages, listing details and set names are sent to identify jewelry, inspect hallmarks, draft listings and answer questions",
+        "RevenueCat (subscription and purchase verification)",
+        "Apple App Store (payments, app lookup), iCloud / CloudKit (collection sync)",
+        "gold-api.com (precious metal spot prices, fetched by our server)",
+        "frankfurter.dev (public currency exchange rates)"
+      ]
     }
   ]
 }

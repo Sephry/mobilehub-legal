@@ -1,0 +1,92 @@
+{
+  "title": "Privacy Policy",
+  "intro": "This policy explains what data JewelCheck (\"the app\") processes, why we use it and who we share it with. The app is provided by Mobilehub (\"we\", \"us\"). JewelCheck has no user accounts: your collection is stored on your device and, if you use iCloud, in your own private iCloud. We do not show ads, we do not sell your data and we do not track you across apps or websites.",
+  "sections": [
+    {
+      "heading": "1. Data we process",
+      "paragraphs": [
+        "No account: You do not need to sign up. We do not ask for your name, email address or phone number.",
+        "Jewelry photos: When you identify a piece, run a Hallmark & Authenticity Check or use Batch Scan, the photos you take or choose from your photo library, any corrections or hints you enter (for example metal purity, weight or maker) and your app language are sent to our server to be analysed. In Batch Scan, individual pieces are first detected and cropped on your device using Apple's Vision framework before each selected crop is sent. Our server passes the request to our AI provider (see Section 3) and returns the result to the app. We do not store your photos or the results on our servers.",
+        "AI Gemologist chat: When you ask the AI Gemologist a question, your message, the recent messages of that conversation, any photo you choose to attach, your app language and—when you chat from a saved piece or enable collection context—a text summary of that piece or your collection (titles, categories, materials, gemstones and estimated values) are sent to our server and to our AI provider to write an answer. Your private vault notes and insurance details are not included in this summary, and conversations are not stored on our servers.",
+        "Resale listings and set checklists: When you draft a resale listing, a text summary of the piece together with your chosen marketplace, condition and app language is sent to our server and to our AI provider. When you create a checklist for a jewelry set or series, the name you enter and your app language are sent to our AI provider to list the pieces in that set.",
+        "Spot prices and exchange rates: To show melt values, portfolio trends and price alerts, the app requests live and historical precious metal spot prices (gold, silver, platinum and palladium) from our server, which fetches them from gold-api.com. To convert values into your chosen currency, the app fetches daily European Central Bank reference exchange rates directly from frankfurter.dev. These requests contain no photos and nothing that identifies you.",
+        "Purchases: Your Jewelry Pro status and purchase details (product, store transaction ID and date) are processed by RevenueCat together with a random, anonymous app user ID. The app also sends that anonymous RevenueCat app user ID to our server so we can verify your active subscription for paid AI features. We never see your card or payment details; payment is taken by Apple.",
+        "On-device camera, OCR and biometric features: The Digital Loupe, Batch Scan item detection and Lab Certificate OCR (for GIA, IGI, HRD, AGL and EGL reports) run on your device using Apple's Vision and camera frameworks; certificate photos scanned for OCR are not sent to our servers. If you turn on Face ID, Touch ID or passcode Vault Lock, authentication is handled entirely by iOS on your device; biometric data never leaves your device and is never accessible to us.",
+        "Technical data: Our server keeps short operational logs (for example the time of a request, the endpoint and the result code) and briefly holds IP addresses in memory to limit the number of requests. This is used only to run the service and prevent abuse.",
+        "We do not use analytics or advertising tools, and we do not collect your location, contacts or advertising identifier. The app only accesses photos that you take with the camera or choose from your photo library yourself."
+      ]
+    },
+    {
+      "heading": "2. Data stored on your device and in your iCloud",
+      "paragraphs": [
+        "Your collection (saved pieces, photos, AI analyses, hallmark findings, notes, measurements, ownership records, albums and checklists) is stored on your device. If you are signed in to iCloud, this collection data is also stored in the app's private database in your iCloud account (Apple CloudKit) so that it appears on your other devices. This data belongs to your Apple Account and we cannot access it. Apple's privacy policy applies to iCloud.",
+        "Per-piece Vault details (storage location, insurance provider and policy number, provenance and heirloom notes, certificate numbers and grades, wear logs, care history and extra photo attachments such as receipts or certificates) and your saved AI Gemologist chat threads are stored locally on your device.",
+        "Your settings (language, currency, theme, Discreet Mode, Vault Lock preference, notification choices and custom metal price targets), onboarding preferences, the number of free scans you have used, cached prices and the portfolio summary shown in Home Screen / Lock Screen widgets and Siri Shortcuts are stored on your device only.",
+        "Daily care reminders, metal price movement alerts, custom price target alerts and piece care reminders are scheduled locally on your device; no push token is sent to us. To check for price alerts, the app occasionally fetches current metal spot prices from our server in the background.",
+        "When you export a PDF appraisal report, CSV spreadsheet or JSON full backup, the file is generated locally on your device and shared only with the apps or people you choose."
+      ]
+    },
+    {
+      "heading": "3. AI provider",
+      "paragraphs": [
+        "Jewelry identification, Hallmark & Authenticity Check, Batch Scan analysis, AI Gemologist chat, resale listing drafting and set checklists are powered by OpenAI. The data described in Section 1 for these features is sent to OpenAI through its API, without your name, contact details or any identifier of you or your device. OpenAI processes it under its own privacy policy and API data usage terms, and may retain it for a limited time, for example to monitor abuse.",
+        "AI results can be wrong. We recommend that you do not include personal or sensitive information (such as full names, home addresses or insurance policy numbers) in your photos or chat messages."
+      ]
+    },
+    {
+      "heading": "4. Other services",
+      "paragraphs": [
+        "Apple: App Store payments and subscriptions, iCloud / CloudKit sync, the in-app rating prompt and the public iTunes Search API (used to show Mobilehub's other apps in Settings based on your device region).",
+        "RevenueCat, Inc.: managing and verifying subscriptions.",
+        "gold-api.com: our server fetches precious metal spot prices from it. Your photos and device data are not sent to it.",
+        "frankfurter.dev: the app fetches public currency exchange rates directly from it to convert displayed values.",
+        "Google: if you choose to send feedback from Settings, the form is hosted on Google Forms and what you write there is processed by Google.",
+        "Links: some buttons open external websites, such as GIA, IGI or HRD Antwerp certificate verification pages, or marketplace searches on eBay, 1stDibs, Chrono24 or Etsy. Those websites have their own privacy policies.",
+        "Legal requirements: we may disclose information where required by law."
+      ]
+    },
+    {
+      "heading": "5. Retention and deletion",
+      "paragraphs": [
+        "Photos, chat messages, listing contexts and other data sent with an AI request are used only to answer that request and are not kept on our servers afterwards. Server operational logs are kept only as long as needed for operation and security.",
+        "You can delete any saved piece (along with its local vault metadata and photo attachments) from its detail screen, delete albums in Collections, or clear any AI Gemologist conversation from the chat screen. If iCloud is on, deleting a piece or album also removes it from iCloud and from your other synced devices. Deleting the app removes all data stored on the device; you can also remove the app's iCloud data in the iOS Settings app."
+      ]
+    },
+    {
+      "heading": "6. Your rights",
+      "paragraphs": [
+        "Depending on where you live (for example under the GDPR or Turkish KVKK), you have the right to access, correct, delete and port your personal data and to object to its processing. Because we keep no account or collection data on our servers, most of your data is under your own control on your device and in your iCloud. For any request or question, contact us at the address below; we will respond within a reasonable time."
+      ]
+    },
+    {
+      "heading": "7. Security",
+      "paragraphs": [
+        "All communication between the app and our server is encrypted (HTTPS), and our server applies rate limiting and subscription verification on paid AI endpoints. Inside the app, you can also turn on Face ID, Touch ID or passcode Vault Lock and Discreet Mode to protect your collection on your device. No system is completely secure, but we take reasonable measures to protect your data."
+      ]
+    },
+    {
+      "heading": "8. Children",
+      "paragraphs": [
+        "The app is not directed to children under 13 and we do not knowingly collect personal information from them."
+      ]
+    },
+    {
+      "heading": "9. International transfers",
+      "paragraphs": [
+        "Our service providers, including OpenAI and RevenueCat, may process data on servers outside your country, for example in the United States. These transfers are made with safeguards that comply with applicable data protection rules."
+      ]
+    },
+    {
+      "heading": "10. Changes",
+      "paragraphs": [
+        "We may update this policy. We will announce significant changes in the app; the current version is always on this page."
+      ]
+    },
+    {
+      "heading": "11. Contact",
+      "paragraphs": [
+        "For questions and requests, contact us at {contact}."
+      ]
+    }
+  ]
+}
