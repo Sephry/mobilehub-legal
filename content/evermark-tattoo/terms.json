@@ -5,14 +5,14 @@
     {
       "heading": "1. The service",
       "paragraphs": [
-        "Evermark Tattoo draws tattoo designs with artificial intelligence. You describe an idea, choose a style and an ink, and the app returns an image. You can keep your designs in a gallery on your device, save them to your photo library and share them."
+        "Evermark Tattoo draws tattoo designs with artificial intelligence. You describe an idea, choose a style and an ink, and the app returns an image. Some tools also work on a photo or a design you choose, an assistant answers questions about tattoos, and a map shows tattoo artists near you. You can keep your designs in a gallery on your device, save them to your photo library and share them."
       ]
     },
     {
       "heading": "2. A design is not a tattoo yet",
       "paragraphs": [
         "A tattoo is permanent. The app gives you ideas and drafts; it is not a tattoo studio and does not replace the advice of a professional tattoo artist. Before you get a tattoo, have an artist check whether the design suits your skin, the size and the place on your body, and redraw it where needed.",
-        "Nothing in the app is medical advice. If you have an allergy, a skin condition or another health concern, talk to a doctor before you get a tattoo.",
+        "Nothing in the app is medical advice, including the answers of the assistant. If you have an allergy, a skin condition or another health concern, talk to a doctor before you get a tattoo.",
         "Many countries set a minimum age for getting a tattoo or require the consent of a parent. You are responsible for following the rules that apply to you. The decision to get a tattoo, and its result, are yours and your artist's."
       ]
     },
@@ -20,19 +20,20 @@
       "heading": "3. AI results can be wrong",
       "paragraphs": [
         "Designs are generated automatically from your text. A design may not match your idea, and it can contain mistakes such as wrong anatomy, uneven lines or missing details.",
+        "The assistant's answers are generated automatically as well and can be wrong or incomplete. The aftercare instructions of your own artist come first.",
         "Check lettering, numbers, dates, foreign words and symbols with special care, and have a person who knows the language confirm them. A symbol can also have a cultural, religious or political meaning that the app does not point out."
       ]
     },
     {
       "heading": "4. Limits on use",
       "paragraphs": [
-        "To protect the service from abuse, we limit the number of designs per device and day and the number of requests in a short time. The app shows how many designs you have left. We may change these limits, and we may change which features are free."
+        "To protect the service from abuse, we limit the number of designs and assistant answers per device and day and the number of requests in a short time. The app shows how many designs you have left. We may change these limits, and we may change which features are free."
       ]
     },
     {
-      "heading": "5. Your ideas and your designs",
+      "heading": "5. Your ideas, your pictures and your designs",
       "paragraphs": [
-        "The text you write remains yours. You allow us and our service providers to process it only to create your design.",
+        "The text you write and the pictures you send remain yours. You allow us and our service providers to process them only to create your design or to answer you. Send only pictures you are allowed to use, and photos of other people only if they agree.",
         "We claim no ownership of the designs the app creates for you. As far as we are concerned, you may use them for any lawful purpose, including having them tattooed and sharing them.",
         "We cannot promise that a design is unique or free of the rights of others. Other people can receive a similar design, a result can resemble an existing work, and in some countries images made by artificial intelligence are not protected by copyright. If you plan to use a design commercially, check this first."
       ]
@@ -54,7 +55,7 @@
     {
       "heading": "8. Third-party services",
       "paragraphs": [
-        "The app relies on third-party services, such as Apple and Replicate. We are not responsible for their availability or terms. Tattoo artists and studios are independent of us."
+        "The app relies on third-party services, such as Apple, Replicate and OpenAI. We are not responsible for their availability or terms. Tattoo artists and studios are independent of us. The entries on the map come from Apple Maps; we have not checked them and do not recommend any of them."
       ]
     },
     {

@@ -61,7 +61,9 @@
       "last_updated": "2026-12-22",
       "uses_subscriptions": false,
       "third_parties": [
-        "Replicate: tattoo ideas, the style and the ink are sent to draw designs",
+        "Replicate: tattoo ideas, the style, the ink and the picture used in some tools are sent to draw designs",
+        "OpenAI: messages to the assistant are sent to answer them",
+        "Apple Maps: the area of the map and the search words, to show tattoo artists nearby",
         "Apple App Store (distribution), App Attest (app verification)"
       ]
     }

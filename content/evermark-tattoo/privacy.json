@@ -5,37 +5,43 @@
     {
       "heading": "1. Data we process",
       "paragraphs": [
-        "No account: You do not need to sign up. We do not ask for your name, email address or phone number.",
+        "No account: You do not need to sign up. We do not ask for your email address or phone number. You can add a name and a photo to your profile in the app; both are optional and stay on your device (see Section 2).",
         "Your tattoo idea: When you ask for a design, the text you write is sent to our server together with the style and the ink (black or color) you chose. Our server passes them to our image generation provider (see Section 3) and returns the finished image to the app. We do not store your ideas or your designs on our servers.",
-        "Daily limit: Our server counts how many designs a device has received on the current day, so that it can apply the daily limit. The count is linked to the random key ID described under App verification, is held in memory only and starts again every day.",
+        "Pictures you send for drawing: Three tools work on a picture. Photo to tattoo sends the photo you chose, Cover-up sends only the rectangular part of your photo around the ring you place on the old tattoo, and Touch up sends the design you want to change. The picture is sent only when you tap the draw button. It goes to our server and to our image generation provider like your idea, as a smaller copy without the location stored in the original. We do not store it on our servers. The app keeps it in the memory of your device, not in a file, until your next drawing or until you close the app, so that you can try again. Please choose photos of other people only if they agree.",
+        "Assistant: When you write to the assistant, the latest messages of the conversation (up to 20) are sent to our server, which passes them to our language model provider (see Section 3) and returns the answer. We do not store the conversation on our servers. The app keeps it only while the assistant is open.",
+        "Daily limit: Our server counts how many designs and how many answers of the assistant a device has received on the current day, so that it can apply the daily limits. The counts are linked to the random key ID described under App verification, are held in memory only and start again every day.",
         "App verification: To protect our server from abuse, the app uses Apple's App Attest to confirm that requests come from a genuine copy of the app. For each installation our server keeps a random key ID, its public key, a usage counter and the date it was registered. This does not identify you personally.",
         "Technical data: Our server keeps short operational logs (for example the time of a request, the endpoint and the result code) and briefly holds IP addresses in memory to limit the number of requests. This is used only to run the service and prevent abuse.",
-        "We do not use analytics or advertising tools, and we do not collect your location, contacts or advertising identifier. The app only uses photos that you take with the camera or choose from your photo library yourself, and only for Try on body (see Section 2)."
+        "We do not use analytics or advertising tools, and we do not collect your contacts or advertising identifier. Your location is used only on your device and with Apple Maps, never on our server (see Artists nearby in Section 2). The app only uses photos that you take with the camera or choose from your photo library yourself, and only for Try on body, Photo to tattoo, Cover-up and your profile photo."
       ]
     },
     {
       "heading": "2. Data stored on your device",
       "paragraphs": [
         "Your gallery (the images, the ideas you wrote for them, the style, the ink and the date) and your settings are stored on your device. We cannot access them.",
-        "Try on body: To show a design on skin, you can use a picture that comes with the app, take a photo with the camera or choose one from your photo library. The design is placed on the photo on your device. Your photo is not sent to our server, to Replicate or to anyone else, the app does not analyse who or what is in it, and it is discarded when you close the screen. If you save or share the result, the new picture does not contain the location stored in your original photo.",
-        "Camera: The app uses the camera only when you choose to take a photo for Try on body, and only after you have allowed it. You can withdraw this permission at any time in iOS Settings.",
-        "Photo library: The app adds a design or a Try on body picture to your photo library only when you save it. New designs are also added if you turn on automatic saving in Settings. For this the app asks for permission to add photos only; you can withdraw it at any time in iOS Settings. When you choose a photo for Try on body, iOS shows you your library and gives the app only the photo you pick, so the app cannot see your other photos.",
+        "Your profile: If you add a name or a photo to your profile, the app stores them on your device only. They are not sent to our server, to Replicate or to anyone else. The photo is stored as a small copy that does not contain the location of the original. You can change or remove both at any time in your profile.",
+        "Try on body: To show a design on skin, you can use a picture that comes with the app, take a photo with the camera or choose one from your photo library. The design is placed on the photo on your device. A photo you choose here is not sent to our server, to Replicate or to anyone else, the app does not analyse who or what is in it, and it is discarded when you close the screen. After a Cover-up, the photo you chose there is shown here again; only the part around the ring was sent, as described in Section 1. If you save or share the result, the new picture does not contain the location stored in your original photo.",
+        "Lettering: Lettering is drawn on your device. The words you type there are not sent to anyone.",
+        "Artists nearby: If you allow it, the app uses your location while this screen is open to show tattoo artists near you. The map and the search come from Apple Maps, so Apple receives the area shown on the map and the search words, under its own privacy policy. Your location is not sent to our server and is not stored. Without the permission you can move the map or search for a city. You can withdraw the permission at any time in iOS Settings.",
+        "Camera: The app uses the camera only when you choose to take a photo for one of these tools or for your profile, and only after you have allowed it. You can withdraw this permission at any time in iOS Settings.",
+        "Photo library: The app adds a design or a Try on body picture to your photo library only when you save it. New designs are also added if you turn on automatic saving in Settings. For this the app asks for permission to add photos only; you can withdraw it at any time in iOS Settings. When you choose a photo in the app, iOS shows you your library and gives the app only the photo you pick, so the app cannot see your other photos.",
         "If you back up your device to iCloud or to a computer, the app's data may be part of that backup. Designs in your photo library may be synced by iCloud Photos if you use it. Apple's privacy policy applies to iCloud.",
         "Sharing: When you share a design or a Try on body picture, it goes to the app or person you choose. Their own privacy rules apply to it."
       ]
     },
     {
-      "heading": "3. Image generation provider",
+      "heading": "3. Artificial intelligence providers",
       "paragraphs": [
-        "Designs are drawn by an artificial intelligence model that we use through Replicate. Your idea, the style and the ink are sent to Replicate through its API, without your name, contact details, IP address or any identifier of you or your device. Replicate processes them under its own privacy policy and terms. According to Replicate, the text and the images of such requests are deleted automatically after about one hour.",
+        "Designs are drawn by an artificial intelligence model that we use through Replicate. Your idea, the style, the ink and, for the tools named in Section 1, your picture are sent to Replicate through its API, without your name, contact details, IP address or any identifier of you or your device. Replicate processes them under its own privacy policy and terms. According to Replicate, the text and the images of such requests are deleted automatically after about one hour.",
+        "The assistant answers with a language model of OpenAI. Your messages are sent to OpenAI through its API, without your name, contact details, IP address or any identifier of you or your device. According to OpenAI, data sent through its API is not used to train its models by default, and is kept for up to 30 days to detect abuse.",
         "An automatic safety check can refuse an idea or an image.",
-        "Please do not write personal information in your idea that you do not want to share, such as a full name, an address or details about your health. If you want a name or a date in your tattoo, keep in mind that this text is sent as described above."
+        "Please do not write personal information in your idea or in a message to the assistant that you do not want to share, such as a full name, an address or details about your health. If you want a name or a date in your tattoo, keep in mind that this text is sent as described above."
       ]
     },
     {
       "heading": "4. Other services",
       "paragraphs": [
-        "Apple: distribution of the app through the App Store, and App Attest for app verification.",
+        "Apple: distribution of the app through the App Store, App Attest for app verification, and Apple Maps for Artists nearby.",
         "Links: Some buttons open web pages, such as this policy. Other websites have their own privacy policies.",
         "Legal requirements: We may disclose information where required by law."
       ]
@@ -43,9 +49,9 @@
     {
       "heading": "5. Retention and deletion",
       "paragraphs": [
-        "Your idea and the finished image are used only to answer your request and are not kept on our servers afterwards. Photos you use for Try on body never reach our servers.",
+        "Your idea, a picture you send with it, your messages to the assistant and the results are used only to answer your request and are not kept on our servers afterwards. Photos you choose in Try on body or for your profile never reach our servers.",
         "The app verification record described in Section 1 is kept to prevent abuse. Server logs are kept only as long as needed for operation and security.",
-        "You can delete a single design in the gallery, or all of them under Settings > Delete all designs. Deleting the app also removes the gallery from the device. Copies in your photo library, in your backups and with people you shared them with are not deleted by the app; you can remove the ones in your photo library in the Photos app."
+        "You can delete a single design in the gallery, or all of them under Settings > Delete all designs. This does not remove the name and the photo in your profile; you can remove them there. Deleting the app also removes the gallery and your profile from the device. Copies in your photo library, in your backups and with people you shared them with are not deleted by the app; you can remove the ones in your photo library in the Photos app."
       ]
     },
     {
@@ -69,7 +75,7 @@
     {
       "heading": "9. International transfers",
       "paragraphs": [
-        "Our service providers, including Replicate, may process data on servers outside your country, for example in the United States. Where data protection rules require safeguards for such transfers, we rely on the safeguards those rules provide for."
+        "Our service providers, including Replicate and OpenAI, may process data on servers outside your country, for example in the United States. Where data protection rules require safeguards for such transfers, we rely on the safeguards those rules provide for."
       ]
     },
     {
