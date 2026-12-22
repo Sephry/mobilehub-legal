@@ -42,6 +42,18 @@
         "gold-api.com (precious metal spot prices, fetched by our server)",
         "frankfurter.dev (public currency exchange rates)"
       ]
+    },
+    {
+      "slug": "chartai",
+      "name": "ChartAI",
+      "last_updated": "2026-12-22",
+      "uses_subscriptions": true,
+      "third_parties": [
+        "OpenAI: chart images, notes, trading profile and questions are sent to analyze charts and answer questions",
+        "RevenueCat (subscription and purchase verification)",
+        "Apple App Store (payments), App Attest (app verification), push notifications; Google Firebase App Check in versions earlier than 2.1",
+        "Binance, Yahoo Finance and gold-api.com (live prices, fetched by our server)"
+      ]
     }
   ]
 }
