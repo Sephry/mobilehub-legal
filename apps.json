@@ -54,6 +54,16 @@
         "Apple App Store (payments), App Attest (app verification), push notifications; Google Firebase App Check in versions earlier than 2.1",
         "Binance, Yahoo Finance and gold-api.com (live prices, fetched by our server)"
       ]
+    },
+    {
+      "slug": "evermark-tattoo",
+      "name": "Evermark Tattoo",
+      "last_updated": "2026-12-22",
+      "uses_subscriptions": false,
+      "third_parties": [
+        "Replicate: tattoo ideas, the style and the ink are sent to draw designs",
+        "Apple App Store (distribution), App Attest (app verification)"
+      ]
     }
   ]
 }

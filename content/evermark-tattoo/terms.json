@@ -1,0 +1,97 @@
+{
+  "title": "Terms of Use",
+  "intro": "These terms govern your use of Evermark Tattoo (\"the app\"), provided by Mobilehub (\"we\", \"us\"). By using the app you agree to these terms and to our Privacy Policy. If you do not agree, do not use the app.",
+  "sections": [
+    {
+      "heading": "1. The service",
+      "paragraphs": [
+        "Evermark Tattoo draws tattoo designs with artificial intelligence. You describe an idea, choose a style and an ink, and the app returns an image. You can keep your designs in a gallery on your device, save them to your photo library and share them."
+      ]
+    },
+    {
+      "heading": "2. A design is not a tattoo yet",
+      "paragraphs": [
+        "A tattoo is permanent. The app gives you ideas and drafts; it is not a tattoo studio and does not replace the advice of a professional tattoo artist. Before you get a tattoo, have an artist check whether the design suits your skin, the size and the place on your body, and redraw it where needed.",
+        "Nothing in the app is medical advice. If you have an allergy, a skin condition or another health concern, talk to a doctor before you get a tattoo.",
+        "Many countries set a minimum age for getting a tattoo or require the consent of a parent. You are responsible for following the rules that apply to you. The decision to get a tattoo, and its result, are yours and your artist's."
+      ]
+    },
+    {
+      "heading": "3. AI results can be wrong",
+      "paragraphs": [
+        "Designs are generated automatically from your text. A design may not match your idea, and it can contain mistakes such as wrong anatomy, uneven lines or missing details.",
+        "Check lettering, numbers, dates, foreign words and symbols with special care, and have a person who knows the language confirm them. A symbol can also have a cultural, religious or political meaning that the app does not point out."
+      ]
+    },
+    {
+      "heading": "4. Limits on use",
+      "paragraphs": [
+        "To protect the service from abuse, we limit the number of designs per device and day and the number of requests in a short time. The app shows how many designs you have left. We may change these limits, and we may change which features are free."
+      ]
+    },
+    {
+      "heading": "5. Your ideas and your designs",
+      "paragraphs": [
+        "The text you write remains yours. You allow us and our service providers to process it only to create your design.",
+        "We claim no ownership of the designs the app creates for you. As far as we are concerned, you may use them for any lawful purpose, including having them tattooed and sharing them.",
+        "We cannot promise that a design is unique or free of the rights of others. Other people can receive a similar design, a result can resemble an existing work, and in some countries images made by artificial intelligence are not protected by copyright. If you plan to use a design commercially, check this first."
+      ]
+    },
+    {
+      "heading": "6. Acceptable use",
+      "paragraphs": [
+        "You agree not to: use the app for anything unlawful; request designs that are sexual, that promote hatred, violence or self-harm, or that harass or degrade a real person; ask for copies of works, logos or characters you have no right to use; copy, modify, resell or reverse engineer the app; or attempt to overload the app or its servers, use automated means to access them, or bypass their security, safety checks or usage limits.",
+        "An automatic safety check can refuse an idea. It can also refuse a harmless idea by mistake; in that case, try describing it in other words. We may restrict access to the service for copies of the app that break these rules."
+      ]
+    },
+    {
+      "heading": "7. Your gallery",
+      "paragraphs": [
+        "Your designs are stored on your device. We do not keep a copy on our servers, so we cannot recover them for you. They may be lost if you delete the app or lose your device without a backup.",
+        "Deleting a design or using Delete all designs cannot be undone."
+      ]
+    },
+    {
+      "heading": "8. Third-party services",
+      "paragraphs": [
+        "The app relies on third-party services, such as Apple and Replicate. We are not responsible for their availability or terms. Tattoo artists and studios are independent of us."
+      ]
+    },
+    {
+      "heading": "9. Changes to the service",
+      "paragraphs": [
+        "We may change, add or remove features to improve the app. Creating a design needs an internet connection and may occasionally be unavailable."
+      ]
+    },
+    {
+      "heading": "10. Limitation of liability",
+      "paragraphs": [
+        "The app is provided \"as is\". To the extent permitted by applicable law, we are not liable for indirect damages arising from your use of the app, or for a tattoo made from a design, including its result, its removal or its correction. This does not limit your statutory rights as a consumer."
+      ]
+    },
+    {
+      "heading": "11. Governing law",
+      "paragraphs": [
+        "These terms are governed by the laws of the {governing_law}, without prejudice to mandatory consumer protection rules in your country of residence."
+      ]
+    },
+    {
+      "heading": "12. Changes to these terms",
+      "paragraphs": [
+        "We may update these terms. The current version is always on this page, with the date of the last update at the top. Continuing to use the app after a change means you accept the updated terms."
+      ]
+    },
+    {
+      "heading": "13. Apple",
+      "paragraphs": [
+        "Apple's standard End User License Agreement (EULA) also applies to your use of the app: {apple_eula}. These terms are between you and us only; Apple is not responsible for the app or its content."
+      ]
+    },
+    {
+      "heading": "14. Contact",
+      "paragraphs": [
+        "For questions and requests, contact us at {contact}."
+      ]
+    }
+  ]
+}
