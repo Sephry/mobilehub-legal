@@ -11,7 +11,7 @@
         "Set checklists: When you create a checklist for a coin set or series, the name you enter is sent to our AI provider to list the coins in that set.",
         "Prices: To show metal values and market prices, the app requests current metal spot prices and sends a coin's catalogue description (such as its country, denomination, year and mint mark) to our server, which looks it up in the Numista catalogue. These requests contain no photos and nothing that identifies you.",
         "Purchases: Your Premium status and purchase details (product, store transaction ID and date) are processed by RevenueCat together with a random, anonymous app user ID. We never see your card or payment details; payment is taken by Apple.",
-        "App verification: To protect our server from abuse, the app uses Firebase App Check by Google, which relies on Apple's App Attest and DeviceCheck to confirm that requests come from a genuine copy of the app. It does not identify you personally.",
+        "App verification: To protect our server from abuse, the app uses Apple's App Attest to confirm that requests come from a genuine copy of the app. For each installation our server keeps a random key ID, its public key and the number of free identifications used with it, so that the free identification can be offered once per device. This does not identify you personally. Version 2.1 and earlier use Firebase App Check by Google for the same purpose.",
         "Technical data: Our server keeps short operational logs (for example the time of a request, the endpoint and the result code) and briefly holds IP addresses in memory to limit the number of requests. This is used only to run the service and prevent abuse.",
         "We do not use analytics or advertising tools, and we do not collect your location, contacts or advertising identifier. The app only uses photos that you take with the camera or choose from your photo library yourself."
       ]
@@ -20,7 +20,7 @@
       "heading": "2. Data stored on your device and in your iCloud",
       "paragraphs": [
         "Your collection (coins, photos, AI analyses, notes, albums and checklists) is stored on your device. If you are signed in to iCloud, it is also stored in the app's private database in your iCloud account (Apple CloudKit) so that it appears on your other devices. This data belongs to your Apple Account and we cannot access it. Apple's privacy policy applies to iCloud.",
-        "Your settings (language, theme and notification choices), the number of free identifications you have used and the data shown in widgets are stored on your device only.",
+        "Your settings (language, theme and notification choices) and the data shown in widgets are stored on your device only. The number of free identifications you have used is stored on your device and, as described under App verification, on our server.",
         "Coin of the Day and metal price alert notifications are scheduled on your device; no push token is sent to us. To check for price alerts, the app occasionally fetches current metal prices from our server in the background."
       ]
     },
@@ -34,9 +34,9 @@
     {
       "heading": "4. Other services",
       "paragraphs": [
-        "Apple: App Store payments, iCloud sync, App Attest and DeviceCheck, and the in-app rating prompt.",
+        "Apple: App Store payments, iCloud sync, App Attest for app verification, and the in-app rating prompt.",
         "RevenueCat, Inc.: managing and verifying subscriptions.",
-        "Google: Firebase App Check for app verification. If you choose to send feedback, the form is hosted on Google Forms and what you write there is processed by Google.",
+        "Google: Firebase App Check for app verification in version 2.1 and earlier. If you choose to send feedback, the form is hosted on Google Forms and what you write there is processed by Google.",
         "Numista and gold-api.com: our server fetches catalogue data, auction results and metal spot prices from them. Your photos and device data are not sent to them.",
         "Links: Some buttons open other websites, such as an eBay search for a coin. Those websites have their own privacy policies.",
         "Legal requirements: We may disclose information where required by law."
@@ -45,7 +45,7 @@
     {
       "heading": "5. Retention and deletion",
       "paragraphs": [
-        "Photos, chat messages and other data sent with a request are used only to answer that request and are not kept on our servers afterwards. Server logs are kept only as long as needed for operation and security.",
+        "Photos, chat messages and other data sent with a request are used only to answer that request and are not kept on our servers afterwards. The app verification record described in Section 1 is kept to prevent abuse. Server logs are kept only as long as needed for operation and security.",
         "You can delete a single coin from its detail screen, or your whole collection under Settings > Delete all coins. If iCloud is on, this also removes the data from iCloud and from your other devices. Deleting the app removes the data stored on the device; you can also remove the app's iCloud data in the iOS Settings app."
       ]
     },
