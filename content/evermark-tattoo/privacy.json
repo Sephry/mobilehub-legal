@@ -10,16 +10,18 @@
         "Daily limit: Our server counts how many designs a device has received on the current day, so that it can apply the daily limit. The count is linked to the random key ID described under App verification, is held in memory only and starts again every day.",
         "App verification: To protect our server from abuse, the app uses Apple's App Attest to confirm that requests come from a genuine copy of the app. For each installation our server keeps a random key ID, its public key, a usage counter and the date it was registered. This does not identify you personally.",
         "Technical data: Our server keeps short operational logs (for example the time of a request, the endpoint and the result code) and briefly holds IP addresses in memory to limit the number of requests. This is used only to run the service and prevent abuse.",
-        "We do not use analytics or advertising tools, and we do not collect your location, contacts or advertising identifier. The app does not use the camera."
+        "We do not use analytics or advertising tools, and we do not collect your location, contacts or advertising identifier. The app only uses photos that you take with the camera or choose from your photo library yourself, and only for Try on body (see Section 2)."
       ]
     },
     {
       "heading": "2. Data stored on your device",
       "paragraphs": [
         "Your gallery (the images, the ideas you wrote for them, the style, the ink and the date) and your settings are stored on your device. We cannot access them.",
-        "Photos: The app adds a design to your photo library only when you save it or turn on automatic saving in Settings. It asks for permission to add photos only, so it cannot see the photos you already have. You can withdraw this permission at any time in iOS Settings.",
+        "Try on body: To show a design on skin, you can use a picture that comes with the app, take a photo with the camera or choose one from your photo library. The design is placed on the photo on your device. Your photo is not sent to our server, to Replicate or to anyone else, the app does not analyse who or what is in it, and it is discarded when you close the screen. If you save or share the result, the new picture does not contain the location stored in your original photo.",
+        "Camera: The app uses the camera only when you choose to take a photo for Try on body, and only after you have allowed it. You can withdraw this permission at any time in iOS Settings.",
+        "Photo library: The app adds a design or a Try on body picture to your photo library only when you save it. New designs are also added if you turn on automatic saving in Settings. For this the app asks for permission to add photos only; you can withdraw it at any time in iOS Settings. When you choose a photo for Try on body, iOS shows you your library and gives the app only the photo you pick, so the app cannot see your other photos.",
         "If you back up your device to iCloud or to a computer, the app's data may be part of that backup. Designs in your photo library may be synced by iCloud Photos if you use it. Apple's privacy policy applies to iCloud.",
-        "Sharing: When you share a design, it goes to the app or person you choose. Their own privacy rules apply to it."
+        "Sharing: When you share a design or a Try on body picture, it goes to the app or person you choose. Their own privacy rules apply to it."
       ]
     },
     {
@@ -41,7 +43,7 @@
     {
       "heading": "5. Retention and deletion",
       "paragraphs": [
-        "Your idea and the finished image are used only to answer your request and are not kept on our servers afterwards.",
+        "Your idea and the finished image are used only to answer your request and are not kept on our servers afterwards. Photos you use for Try on body never reach our servers.",
         "The app verification record described in Section 1 is kept to prevent abuse. Server logs are kept only as long as needed for operation and security.",
         "You can delete a single design in the gallery, or all of them under Settings > Delete all designs. Deleting the app also removes the gallery from the device. Copies in your photo library, in your backups and with people you shared them with are not deleted by the app; you can remove the ones in your photo library in the Photos app."
       ]
