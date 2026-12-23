@@ -25,13 +25,30 @@
       ]
     },
     {
-      "heading": "4. Limits on use",
+      "heading": "4. Free use and Evermark Pro",
       "paragraphs": [
-        "To protect the service from abuse, we limit the number of designs and assistant answers per device and day and the number of requests in a short time. The app shows how many designs you have left. We may change these limits, and we may change which features are free."
+        "You can draw a limited number of designs for free. Some tools, such as Try on body, Stencil and Lettering, are free as well. Evermark Pro unlocks more designs per day, in every tool that draws, and the assistant, as described on the purchase screen.",
+        "To protect the service from abuse, we limit the number of designs and assistant answers per device and day, also with Evermark Pro, and the number of requests in a short time. We may change these limits, and we may change which features are free or included in Evermark Pro."
       ]
     },
     {
-      "heading": "5. Your ideas, your pictures and your designs",
+      "heading": "5. Evermark Pro subscription",
+      "paragraphs": [
+        "Evermark Pro is offered as an auto-renewing subscription (for example weekly, monthly or yearly) at the price shown on the purchase screen, which may vary by country. Payment is charged to your Apple Account when you confirm the purchase.",
+        "The subscription renews automatically unless it is cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within the 24 hours before the current period ends. You can manage and cancel your subscription in your Apple Account settings (Settings > your name > Subscriptions). Deleting the app does not cancel a subscription.",
+        "If a free trial is offered, the paid subscription starts and your account is charged when the trial ends, unless you cancel at least 24 hours before then. Free trials are only available to users who are eligible for them under Apple's rules, and any unused part of a free trial is forfeited when you purchase a subscription."
+      ]
+    },
+    {
+      "heading": "6. Purchases and refunds",
+      "paragraphs": [
+        "All purchases are made through the App Store and are subject to Apple's terms. Refund requests are handled by Apple through its own process.",
+        "You can restore an active subscription on another device signed in to the same Apple Account with Restore on the purchase screen.",
+        "Subscriptions bought in earlier versions of the app, when it was called Tattwist, include Evermark Pro for as long as they run."
+      ]
+    },
+    {
+      "heading": "7. Your ideas, your pictures and your designs",
       "paragraphs": [
         "The text you write and the pictures you send remain yours. You allow us and our service providers to process them only to create your design or to answer you. Send only pictures you are allowed to use, and photos of other people only if they agree.",
         "We claim no ownership of the designs the app creates for you. As far as we are concerned, you may use them for any lawful purpose, including having them tattooed and sharing them.",
@@ -39,57 +56,57 @@
       ]
     },
     {
-      "heading": "6. Acceptable use",
+      "heading": "8. Acceptable use",
       "paragraphs": [
         "You agree not to: use the app for anything unlawful; request designs that are sexual, that promote hatred, violence or self-harm, or that harass or degrade a real person; ask for copies of works, logos or characters you have no right to use; copy, modify, resell or reverse engineer the app; or attempt to overload the app or its servers, use automated means to access them, or bypass their security, safety checks or usage limits.",
         "An automatic safety check can refuse an idea. It can also refuse a harmless idea by mistake; in that case, try describing it in other words. We may restrict access to the service for copies of the app that break these rules."
       ]
     },
     {
-      "heading": "7. Your gallery",
+      "heading": "9. Your gallery",
       "paragraphs": [
         "Your designs are stored on your device. We do not keep a copy on our servers, so we cannot recover them for you. They may be lost if you delete the app or lose your device without a backup.",
         "Deleting a design or using Delete all designs cannot be undone."
       ]
     },
     {
-      "heading": "8. Third-party services",
+      "heading": "10. Third-party services",
       "paragraphs": [
-        "The app relies on third-party services, such as Apple, Replicate and OpenAI. We are not responsible for their availability or terms. Tattoo artists and studios are independent of us. The entries on the map come from Apple Maps; we have not checked them and do not recommend any of them."
+        "The app relies on third-party services, such as Apple, Replicate, OpenAI and RevenueCat. We are not responsible for their availability or terms. Tattoo artists and studios are independent of us. The entries on the map come from Apple Maps; we have not checked them and do not recommend any of them."
       ]
     },
     {
-      "heading": "9. Changes to the service",
+      "heading": "11. Changes to the service",
       "paragraphs": [
         "We may change, add or remove features to improve the app. Creating a design needs an internet connection and may occasionally be unavailable."
       ]
     },
     {
-      "heading": "10. Limitation of liability",
+      "heading": "12. Limitation of liability",
       "paragraphs": [
         "The app is provided \"as is\". To the extent permitted by applicable law, we are not liable for indirect damages arising from your use of the app, or for a tattoo made from a design, including its result, its removal or its correction. This does not limit your statutory rights as a consumer."
       ]
     },
     {
-      "heading": "11. Governing law",
+      "heading": "13. Governing law",
       "paragraphs": [
         "These terms are governed by the laws of the {governing_law}, without prejudice to mandatory consumer protection rules in your country of residence."
       ]
     },
     {
-      "heading": "12. Changes to these terms",
+      "heading": "14. Changes to these terms",
       "paragraphs": [
         "We may update these terms. The current version is always on this page, with the date of the last update at the top. Continuing to use the app after a change means you accept the updated terms."
       ]
     },
     {
-      "heading": "13. Apple",
+      "heading": "15. Apple",
       "paragraphs": [
         "Apple's standard End User License Agreement (EULA) also applies to your use of the app: {apple_eula}. These terms are between you and us only; Apple is not responsible for the app or its content."
       ]
     },
     {
-      "heading": "14. Contact",
+      "heading": "16. Contact",
       "paragraphs": [
         "For questions and requests, contact us at {contact}."
       ]

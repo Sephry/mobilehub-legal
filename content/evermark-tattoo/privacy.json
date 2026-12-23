@@ -10,7 +10,8 @@
         "Pictures you send for drawing: Three tools work on a picture. Photo to tattoo sends the photo you chose, Cover-up sends only the rectangular part of your photo around the ring you place on the old tattoo, and Touch up sends the design you want to change. The picture is sent only when you tap the draw button. It goes to our server and to our image generation provider like your idea, as a smaller copy without the location stored in the original. We do not store it on our servers. The app keeps it in the memory of your device, not in a file, until your next drawing or until you close the app, so that you can try again. Please choose photos of other people only if they agree.",
         "Assistant: When you write to the assistant, the latest messages of the conversation (up to 20) are sent to our server, which passes them to our language model provider (see Section 3) and returns the answer. We do not store the conversation on our servers. The app keeps it only while the assistant is open.",
         "Daily limit: Our server counts how many designs and how many answers of the assistant a device has received on the current day, so that it can apply the daily limits. The counts are linked to the random key ID described under App verification, are held in memory only and start again every day.",
-        "App verification: To protect our server from abuse, the app uses Apple's App Attest to confirm that requests come from a genuine copy of the app. For each installation our server keeps a random key ID, its public key, a usage counter and the date it was registered. This does not identify you personally.",
+        "Purchases: Your Evermark Pro status and purchase details (product, store transaction ID and date) are processed by RevenueCat together with a random, anonymous app user ID. The app also sends this ID to our server, which asks RevenueCat whether the subscription is active. We never see your card or payment details; payment is taken by Apple.",
+        "App verification: To protect our server from abuse, the app uses Apple's App Attest to confirm that requests come from a genuine copy of the app. For each installation our server keeps a random key ID, its public key, a usage counter, the date it was registered and the number of free designs used with it, so that the free design can be offered once. This does not identify you personally.",
         "Technical data: Our server keeps short operational logs (for example the time of a request, the endpoint and the result code) and briefly holds IP addresses in memory to limit the number of requests. This is used only to run the service and prevent abuse.",
         "We do not use analytics or advertising tools, and we do not collect your contacts or advertising identifier. Your location is used only on your device and with Apple Maps, never on our server (see Artists nearby in Section 2). The app only uses photos that you take with the camera or choose from your photo library yourself, and only for Try on body, Photo to tattoo, Cover-up and your profile photo."
       ]
@@ -32,6 +33,7 @@
     {
       "heading": "3. Artificial intelligence providers",
       "paragraphs": [
+        "Your permission: The app asks for your permission before anything is sent to Replicate or OpenAI for the first time, and names both. Without it nothing is sent to them; Try on body, Stencil, Lettering and your gallery work without it. You can withdraw the permission at any time under Settings > Send to AI services. From then on the app sends nothing new to them until you allow it again. A design that is already being drawn is still finished; a request that could not be finished is discarded together with its picture. What was sent before is deleted as described below. Your choice is stored on your device only. If we add another provider, or send more to one of them, the app asks you again.",
         "Designs are drawn by an artificial intelligence model that we use through Replicate. Your idea, the style, the ink and, for the tools named in Section 1, your picture are sent to Replicate through its API, without your name, contact details, IP address or any identifier of you or your device. Replicate processes them under its own privacy policy and terms. According to Replicate, the text and the images of such requests are deleted automatically after about one hour.",
         "The assistant answers with a language model of OpenAI. Your messages are sent to OpenAI through its API, without your name, contact details, IP address or any identifier of you or your device. According to OpenAI, data sent through its API is not used to train its models by default, and is kept for up to 30 days to detect abuse.",
         "An automatic safety check can refuse an idea or an image.",
@@ -41,7 +43,8 @@
     {
       "heading": "4. Other services",
       "paragraphs": [
-        "Apple: distribution of the app through the App Store, App Attest for app verification, and Apple Maps for Artists nearby.",
+        "Apple: distribution of the app and payments through the App Store, App Attest for app verification, and Apple Maps for Artists nearby.",
+        "RevenueCat, Inc.: managing and verifying subscriptions.",
         "Links: Some buttons open web pages, such as this policy. Other websites have their own privacy policies.",
         "Legal requirements: We may disclose information where required by law."
       ]
@@ -57,7 +60,7 @@
     {
       "heading": "6. Your rights",
       "paragraphs": [
-        "Depending on where you live (for example under the GDPR or Turkish KVKK), you have the right to access, correct, delete and port your personal data and to object to its processing. Because we keep no account and no designs on our servers, most of your data is under your own control on your device. The few records we do keep carry only a random ID, so we may not be able to tell which of them belong to you. For any request or question, contact us at the address below; we will respond within a reasonable time."
+        "Depending on where you live (for example under the GDPR or Turkish KVKK), you have the right to access, correct, delete and port your personal data, to object to its processing and to withdraw a permission you gave (see Section 3). Because we keep no account and no designs on our servers, most of your data is under your own control on your device. The few records we do keep carry only a random ID, so we may not be able to tell which of them belong to you. For any request or question, contact us at the address below; we will respond within a reasonable time."
       ]
     },
     {
