@@ -1,0 +1,93 @@
+{
+  "title": "Privacy Policy",
+  "intro": "This policy explains what data PhotoPose (\"the app\") processes, why we use it and who we share it with. The app is provided by Mobilehub (\"we\", \"us\"). PhotoPose has no user accounts: your photos and favorites are stored on your device. We do not show ads, we do not sell your data and we do not track you across apps or websites.",
+  "sections": [
+    {
+      "heading": "1. Data we process",
+      "paragraphs": [
+        "No account: You do not need to sign up. We do not ask for your name, email address or phone number.",
+        "Photos you fix: When you tap Fix the pose, the photo you chose and the pose you picked are sent to our server. The app sends a smaller copy of the photo without the place and time stored in the original. Our server passes it to our AI provider together with a description and a drawing of the pose (see Section 3) and returns the new photo to the app. We do not store your photos or the results on our servers, and we do not write them to our logs.",
+        "People in your photos: Before you send a photo, the app counts on your device how many people can be seen in it, so that it can tell you when the photo does not suit the pose. The app does not recognize who they are, and this information does not leave your device. We do not use photos to identify anyone.",
+        "Daily limit: Our server counts how many fixed photos a device has received on the current day, so that it can apply the daily limit. The count is linked to the random key ID described under App verification, is held in memory only and starts again every day.",
+        "Free fix: Our server also keeps, with the same key ID, how many free fixes the device has received, so that it knows when a subscription is needed.",
+        "Purchases: Your PhotoPose Pro status and purchase details (product, store transaction ID and date) are processed by RevenueCat together with a random, anonymous app user ID. The app also sends this ID to our server, which asks RevenueCat whether the subscription is active. We never see your card or payment details; payment is taken by Apple.",
+        "App verification: To protect our server from abuse, the app uses Apple's App Attest to confirm that requests come from a genuine copy of the app. For each installation our server keeps a random key ID, its public key, usage counters and the date it was registered. This does not identify you personally.",
+        "Technical data: Our server keeps short operational logs (for example the time of a request, the endpoint, the result code and, if a fix failed, the pose and the reason) and briefly holds IP addresses in memory to limit the number of requests. This is used only to run the service and prevent abuse.",
+        "Messages to us: If you write to us, we receive your email address and what you write, and use them only to answer you.",
+        "We do not use analytics or advertising tools, and we do not collect your location, contacts or advertising identifier."
+      ]
+    },
+    {
+      "heading": "2. Data stored on your device",
+      "paragraphs": [
+        "History: For every fixed photo the app keeps the photo you sent, the result, the pose and the date on your device. We cannot access them. The history is left out of iCloud and computer backups.",
+        "Your favorite poses, your settings, your permission for the AI service, whether you have used your free fix, the number of fixes left today and the state of your subscription are stored on your device. They may be part of a backup of your device.",
+        "Camera: The camera shows the outline of a pose over the picture. The app uses it only while this screen is open and only after you have allowed it. A photo you take there stays on your device: it is discarded unless you save it, and it is sent only if you choose to fix it as described in Section 1. You can withdraw the permission at any time in iOS Settings.",
+        "Photo library: When you choose a photo, iOS shows you your library and gives the app only the photo you pick, so the app cannot see your other photos. The app adds a photo to your library only when you save it. For this it asks for permission to add photos only; you can withdraw it at any time in iOS Settings. Photos in your library may be synced by iCloud Photos if you use it. Apple's privacy policy applies to iCloud.",
+        "Sharing: When you share a photo, it goes to the app or person you choose. Their own privacy rules apply to it."
+      ]
+    },
+    {
+      "heading": "3. Artificial intelligence provider",
+      "paragraphs": [
+        "Your permission: The app asks for your permission before the first photo is sent and names Replicate. Without it no photo is sent; the poses, the camera and your history work without it. You can withdraw the permission at any time under Settings > Your photos and AI. From then on the app sends nothing new until you allow it again. A photo that is already being fixed is still finished. If we add another provider, or send more to it, the app asks you again.",
+        "The new photo is drawn by an artificial intelligence model that we use through Replicate. Your photo and the pose are sent to Replicate through its API, without your name, contact details, IP address or any identifier of you or your device. Replicate processes them under its own privacy policy and terms. According to Replicate, the pictures of such requests are deleted automatically after about one hour.",
+        "An automatic safety check can refuse a photo.",
+        "Other people: Please use only photos of yourself, or of adults who know about it and agreed. Do not use photos of children."
+      ]
+    },
+    {
+      "heading": "4. Other services",
+      "paragraphs": [
+        "Apple: distribution of the app through the App Store, App Store payments and subscriptions, and App Attest for app verification.",
+        "RevenueCat, Inc.: managing and verifying subscriptions. RevenueCat also receives technical data from the app, such as its version, the iOS version, the device model, the language and the App Store country.",
+        "Links: Some buttons open web pages, such as this policy. Other websites have their own privacy policies.",
+        "Legal requirements: We may disclose information where required by law."
+      ]
+    },
+    {
+      "heading": "5. Retention and deletion",
+      "paragraphs": [
+        "A photo you send and its result are used only to answer your request and are not kept on our servers afterwards.",
+        "The app verification record described in Section 1, with the number of free fixes, is kept to prevent abuse. Purchase records at RevenueCat are kept as long as needed to manage subscriptions and to meet legal duties. Server logs are kept only as long as needed for operation and security.",
+        "You can delete a single photo in the history, or all of them under Settings > Delete the history. Deleting the app also removes the history, your favorites and your settings from the device. Copies in your photo library and with people you shared them with are not deleted by the app; you can remove the ones in your photo library in the Photos app."
+      ]
+    },
+    {
+      "heading": "6. Your rights",
+      "paragraphs": [
+        "Depending on where you live (for example under the GDPR or Turkish KVKK), you have the right to access, correct, delete and port your personal data, to object to its processing and to withdraw a permission you gave (see Section 3). Because we keep no account and no photos on our servers, most of your data is under your own control on your device. The few records we do keep carry only a random ID, so we may not be able to tell which of them belong to you. For any request or question, contact us at the address below; we will respond within a reasonable time."
+      ]
+    },
+    {
+      "heading": "7. Security",
+      "paragraphs": [
+        "All communication between the app and our server is encrypted (HTTPS), and photos can only be fixed for verified copies of the app. No system is completely secure, but we take reasonable measures to protect your data."
+      ]
+    },
+    {
+      "heading": "8. Children",
+      "paragraphs": [
+        "The app is not directed to children under 13 and we do not knowingly collect personal information from them. Photos of children must not be sent for fixing."
+      ]
+    },
+    {
+      "heading": "9. International transfers",
+      "paragraphs": [
+        "Our service providers, including Replicate and RevenueCat, may process data on servers outside your country, for example in the United States. Where data protection rules require safeguards for such transfers, we rely on the safeguards those rules provide for."
+      ]
+    },
+    {
+      "heading": "10. Changes",
+      "paragraphs": [
+        "We may update this policy. The current version is always on this page, with the date of the last update at the top."
+      ]
+    },
+    {
+      "heading": "11. Contact",
+      "paragraphs": [
+        "For questions and requests, contact us at {contact}."
+      ]
+    }
+  ]
+}
