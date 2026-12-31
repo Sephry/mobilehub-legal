@@ -5,7 +5,7 @@
     {
       "heading": "1. The service",
       "paragraphs": [
-        "ChartAI analyzes images of trading charts using artificial intelligence. It describes the trend, patterns, indicators and possible support and resistance levels it sees, and lays out example scenarios with entry, stop-loss and take-profit levels. It can also combine several timeframes in one report, answer questions about an analysis, show live prices, notify you when a price is reached, keep a history of your analyses, and offer educational articles and quizzes."
+        "ChartAI analyzes images of trading charts using artificial intelligence. It describes the trend, patterns, indicators and possible support and resistance levels it sees, and lays out example scenarios with entry, stop-loss and take-profit levels. It can also combine several timeframes in one report, answer questions about an analysis, show live prices, mark a price alert as reached in the app's alert list, keep a history of your analyses, and offer educational articles and quizzes."
       ]
     },
     {
@@ -27,7 +27,7 @@
       "heading": "4. Live prices and price alerts",
       "paragraphs": [
         "Live prices come from third-party sources. They may be delayed or wrong, and they may differ from the prices on your trading platform.",
-        "Price alerts are a convenience. We check prices at intervals, so a short price move can be missed, and a notification can arrive late or not at all, for example because of your connection, your device settings or an outage. An alert ends after 30 days. Do not rely on alerts alone to manage a position, and never use them in place of a stop order at your broker."
+        "Price alerts are a convenience. We check prices at intervals, so a short price move can be missed. Alerts that have been reached are shown in the app; no notification is sent. An alert ends after 30 days. Do not rely on alerts alone to manage a position, and never use them in place of a stop order at your broker."
       ]
     },
     {
