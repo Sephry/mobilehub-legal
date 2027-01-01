@@ -21,6 +21,7 @@
       "heading": "2. Data stored on your device",
       "paragraphs": [
         "History: For every fixed photo the app keeps the photo you sent, the result, the pose and the date on your device. We cannot access them. The history is left out of iCloud and computer backups.",
+        "Poses from your photos: When you make a pose from a photo, the app finds the people in it on your device and draws their outline. The photo is not sent to us or to anyone else, and the app does not recognize who the people are. It keeps a small copy of the photo and the outline on your device, left out of iCloud and computer backups, until you delete the pose.",
         "Your favorite poses, your settings, your permission for the AI service, whether you have used your free fix, the number of fixes left today and the state of your subscription are stored on your device. They may be part of a backup of your device.",
         "Camera: The camera shows the outline of a pose over the picture. The app uses it only while this screen is open and only after you have allowed it. A photo you take there stays on your device: it is discarded unless you save it, and it is sent only if you choose to fix it as described in Section 1. You can withdraw the permission at any time in iOS Settings.",
         "Photo library: When you choose a photo, iOS shows you your library and gives the app only the photo you pick, so the app cannot see your other photos. The app adds a photo to your library only when you save it. For this it asks for permission to add photos only; you can withdraw it at any time in iOS Settings. Photos in your library may be synced by iCloud Photos if you use it. Apple's privacy policy applies to iCloud.",
@@ -50,7 +51,7 @@
       "paragraphs": [
         "A photo you send and its result are used only to answer your request and are not kept on our servers afterwards.",
         "The app verification record described in Section 1, with the number of free fixes, is kept to prevent abuse. Purchase records at RevenueCat are kept as long as needed to manage subscriptions and to meet legal duties. Server logs are kept only as long as needed for operation and security.",
-        "You can delete a single photo in the history, or all of them under Settings > Delete the history. Deleting the app also removes the history, your favorites and your settings from the device. Copies in your photo library and with people you shared them with are not deleted by the app; you can remove the ones in your photo library in the Photos app."
+        "You can delete a single photo in the history, or all of them under Settings > Delete the history. You can delete a pose you made from a photo in the list of poses in the camera. Deleting the app also removes the history, these poses, your favorites and your settings from the device. Copies in your photo library and with people you shared them with are not deleted by the app; you can remove the ones in your photo library in the Photos app."
       ]
     },
     {
