@@ -70,8 +70,8 @@
     },
     {
       "slug": "photopose",
-      "name": "PhotoPose",
-      "last_updated": "2026-12-27",
+      "name": "Look Natural",
+      "last_updated": "2027-01-01",
       "uses_subscriptions": true,
       "third_parties": [
         "Replicate: the photo you choose and the pose are sent to draw the photo with the new pose",
